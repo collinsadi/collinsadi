@@ -4,6 +4,7 @@ type Item = { name: string; description: string; href: string }
 
 // Edit these lists to change what the page shows.
 const work: Item[] = [
+  { name: 'Remulator', description: 'A sleep lab that runs in your browser', href: 'https://remulator.duetdreaming.com' },
   { name: 'Reeng', description: 'A smart ring for instant stablecoin payments', href: 'https://reeng.xyz' },
   { name: 'ERC-8174', description: 'Lets AI agents read smart contracts', href: 'https://intentspec.collinsadi.xyz' },
   { name: 'Opaque', description: 'Private payments with zero-knowledge proofs', href: 'https://opaque.cash' },
